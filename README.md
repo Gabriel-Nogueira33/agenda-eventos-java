@@ -21,5 +21,5 @@ Permite cadastrar, listar, participar, cancelar participação e ver detalhes de
 ### Opção B — Pelo Terminal (alternativa)
 1. Clonar este repositório:
    ```bash
-   git clone https://github.com/Bieelow/agenda-eventos-java.git
+   git clone https://github.com/Gabriel-Nogueira33/agenda-eventos-java.git
    cd agenda-eventos-java
